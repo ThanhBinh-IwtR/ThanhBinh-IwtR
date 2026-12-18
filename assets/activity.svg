@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 116" width="880" height="116" role="img" aria-labelledby="title">
-<title id="title">Contributions per day from 14 Dec 2025 to 17 Dec 2026: 37 in total, most on 26 Nov 2026 (11).</title>
+<title id="title">Contributions per day from 14 Dec 2025 to 18 Dec 2026: 37 in total, most on 26 Nov 2026 (11).</title>
 <style>
   svg { --violet: #8b74d0; --slate: #768390; }
   text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 11px; fill: var(--slate); }
@@ -8,20 +8,20 @@
   .day { fill: var(--violet); }
 </style>
 <text class="name" x="120" y="76">contributions</text>
-<path class="axis" d="M132 76H860M168.5 76v5M229.7 76v5M284.9 76v5M346.1 76v5M405.2 76v5M466.4 76v5M525.6 76v5M586.8 76v5M647.9 76v5M707.1 76v5M768.3 76v5M827.4 76v5"/>
-<path class="day" d="M342.1 76v-25.5h4V76zM344.1 76v-12.4h4V76zM346.0 76v-16.7h4V76zM535.4 76v-12.4h4V76zM549.2 76v-34.2h4V76zM679.5 76v-12.4h4V76zM681.4 76v-12.4h4V76zM715.0 76v-16.7h4V76zM754.4 76v-25.5h4V76zM756.4 76v-12.4h4V76zM760.3 76v-12.4h4V76zM809.7 76v-12.4h4V76zM813.6 76v-12.4h4V76zM815.6 76v-56.0h4V76z"/>
-<text x="168.5" y="95">Jan</text>
-<text x="168.5" y="109">2026</text>
-<text x="229.7" y="95">Feb</text>
-<text x="284.9" y="95">Mar</text>
-<text x="346.1" y="95">Apr</text>
-<text x="405.2" y="95">May</text>
-<text x="466.4" y="95">Jun</text>
-<text x="525.6" y="95">Jul</text>
-<text x="586.8" y="95">Aug</text>
-<text x="647.9" y="95">Sep</text>
-<text x="707.1" y="95">Oct</text>
-<text x="768.3" y="95">Nov</text>
-<text x="827.4" y="95">Dec</text>
-<text x="817.6" y="11" text-anchor="middle">11 on 26 Nov</text>
+<path class="axis" d="M132 76H860M168.4 76v5M229.4 76v5M284.5 76v5M345.5 76v5M404.5 76v5M465.5 76v5M524.5 76v5M585.5 76v5M646.5 76v5M705.5 76v5M766.5 76v5M825.6 76v5"/>
+<path class="day" d="M341.5 76v-25.5h4V76zM343.5 76v-12.4h4V76zM345.4 76v-16.7h4V76zM534.3 76v-12.4h4V76zM548.1 76v-34.2h4V76zM678.0 76v-12.4h4V76zM679.9 76v-12.4h4V76zM713.4 76v-16.7h4V76zM752.7 76v-25.5h4V76zM754.7 76v-12.4h4V76zM758.6 76v-12.4h4V76zM807.8 76v-12.4h4V76zM811.8 76v-12.4h4V76zM813.7 76v-56.0h4V76z"/>
+<text x="168.4" y="95">Jan</text>
+<text x="168.4" y="109">2026</text>
+<text x="229.4" y="95">Feb</text>
+<text x="284.5" y="95">Mar</text>
+<text x="345.5" y="95">Apr</text>
+<text x="404.5" y="95">May</text>
+<text x="465.5" y="95">Jun</text>
+<text x="524.5" y="95">Jul</text>
+<text x="585.5" y="95">Aug</text>
+<text x="646.5" y="95">Sep</text>
+<text x="705.5" y="95">Oct</text>
+<text x="766.5" y="95">Nov</text>
+<text x="825.6" y="95">Dec</text>
+<text x="815.7" y="11" text-anchor="middle">11 on 26 Nov</text>
 </svg>
