@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 116" width="880" height="116" role="img" aria-labelledby="title">
-<title id="title">Contributions per day from 28 Dec 2025 to 30 Dec 2026: 37 in total, most on 26 Nov 2026 (11).</title>
+<title id="title">Contributions per day from 28 Dec 2025 to 31 Dec 2026: 37 in total, most on 26 Nov 2026 (11).</title>
 <style>
   svg { --violet: #8b74d0; --slate: #768390; }
   text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 11px; fill: var(--slate); }
@@ -8,20 +8,20 @@
   .day { fill: var(--violet); }
 </style>
 <text class="name" x="120" y="76">contributions</text>
-<path class="axis" d="M132 76H860M140.9 76v5M202.2 76v5M257.6 76v5M318.9 76v5M378.3 76v5M439.6 76v5M499.0 76v5M560.3 76v5M621.6 76v5M681.0 76v5M742.3 76v5M801.6 76v5"/>
-<path class="day" d="M315.0 76v-25.5h4V76zM316.9 76v-12.4h4V76zM318.9 76v-16.7h4V76zM508.8 76v-12.4h4V76zM522.7 76v-34.2h4V76zM653.2 76v-12.4h4V76zM655.2 76v-12.4h4V76zM688.9 76v-16.7h4V76zM728.4 76v-25.5h4V76zM730.4 76v-12.4h4V76zM734.4 76v-12.4h4V76zM783.8 76v-12.4h4V76zM787.8 76v-12.4h4V76zM789.8 76v-56.0h4V76z"/>
+<path class="axis" d="M132 76H860M140.9 76v5M202.0 76v5M257.3 76v5M318.4 76v5M377.6 76v5M438.8 76v5M498.0 76v5M559.1 76v5M620.3 76v5M679.5 76v5M740.6 76v5M799.8 76v5"/>
+<path class="day" d="M314.5 76v-25.5h4V76zM316.4 76v-12.4h4V76zM318.4 76v-16.7h4V76zM507.8 76v-12.4h4V76zM521.6 76v-34.2h4V76zM651.8 76v-12.4h4V76zM653.8 76v-12.4h4V76zM687.3 76v-16.7h4V76zM726.8 76v-25.5h4V76zM728.8 76v-12.4h4V76zM732.7 76v-12.4h4V76zM782.0 76v-12.4h4V76zM786.0 76v-12.4h4V76zM788.0 76v-56.0h4V76z"/>
 <text x="140.9" y="95">Jan</text>
 <text x="140.9" y="109">2026</text>
-<text x="202.2" y="95">Feb</text>
-<text x="257.6" y="95">Mar</text>
-<text x="318.9" y="95">Apr</text>
-<text x="378.3" y="95">May</text>
-<text x="439.6" y="95">Jun</text>
-<text x="499.0" y="95">Jul</text>
-<text x="560.3" y="95">Aug</text>
-<text x="621.6" y="95">Sep</text>
-<text x="681.0" y="95">Oct</text>
-<text x="742.3" y="95">Nov</text>
-<text x="801.6" y="95">Dec</text>
-<text x="791.8" y="11" text-anchor="middle">11 on 26 Nov</text>
+<text x="202.0" y="95">Feb</text>
+<text x="257.3" y="95">Mar</text>
+<text x="318.4" y="95">Apr</text>
+<text x="377.6" y="95">May</text>
+<text x="438.8" y="95">Jun</text>
+<text x="498.0" y="95">Jul</text>
+<text x="559.1" y="95">Aug</text>
+<text x="620.3" y="95">Sep</text>
+<text x="679.5" y="95">Oct</text>
+<text x="740.6" y="95">Nov</text>
+<text x="799.8" y="95">Dec</text>
+<text x="790.0" y="11" text-anchor="middle">11 on 26 Nov</text>
 </svg>
